@@ -1,0 +1,52 @@
+
+
+
+body {
+
+  background: linear-gradient(#71b48d, #98b9f2);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  font-family: "Nunito", sans-serif;
+  color: #333
+}
+
+
+input {
+  background-color: #77809e;
+  color: white;
+  padding: 15px 32px;
+  border: none;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 10px;
+}
+
+#img_bei_index {
+  border-radius: 25px;
+
+}
+
+
+
+
+
+/*footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 1rem 0;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}*/
+
+p,
+a,
+h1,
+h2 {
+  color: white;
+
+}
